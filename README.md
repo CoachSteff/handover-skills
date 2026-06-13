@@ -12,11 +12,6 @@ Two skills, one contract:
 | **Handover** | `/handover` | At a milestone or phase change, captures the session's real state into in-repo artifacts and writes a self-contained startup brief. |
 | **Resume** | `/resume` | In a fresh session, reads the brief, verifies it against the live files and git, reconciles any drift, then restates the plan before changing anything. |
 
-## Documentation
-
-- [MANUAL.md](./MANUAL.md) — full manual (English): the problem, the strategies, when to use which, with a flowchart.
-- [HANDLEIDING.md](./HANDLEIDING.md) — volledige handleiding (Nederlands).
-
 ## Why bother
 
 Long sessions fail in two ways: the context window fills with noise, and the model starts trusting
@@ -97,4 +92,8 @@ the only dependencies are `git` and a shell.
 
 ## License
 
-Free to use and adapt for your own projects and teaching.
+© 2026 Steff VanHaverbeke (CoachSteff). Licensed under
+[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — a copyleft
+license. You may share and adapt this material, including commercially, as long as
+you **credit Steff VanHaverbeke (CoachSteff)**, link to the license, indicate any
+changes, and license your derivatives under the same terms. See [LICENSE](./LICENSE).
