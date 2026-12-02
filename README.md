@@ -90,6 +90,12 @@ the only dependencies are `git` and a shell.
 - Use **`/resume`** at the start of a fresh session on a project that already has a `HANDOVER.md`.
   It verifies before it trusts, and it won't edit until it has restated the plan.
 
+## See also
+
+[Backlog & Sprint](https://github.com/CoachSteff/backlog-sprint-skills): `/backlog` keeps one
+list of work per project with hard "done when" criteria, and `/sprint` delegates that work to
+worker sessions and closes items only with evidence. A handover's next steps can cite backlog IDs.
+
 ## License
 
 © 2026 Steff VanHaverbeke (CoachSteff). Licensed under
