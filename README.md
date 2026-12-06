@@ -98,8 +98,8 @@ worker sessions and closes items only with evidence. A handover's next steps can
 
 ## License
 
-© 2026 Steff VanHaverbeke (CoachSteff). Licensed under
+© 2026 Steff Vanhaverbeke (CoachSteff). Licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — a copyleft
 license. You may share and adapt this material, including commercially, as long as
-you **credit Steff VanHaverbeke (CoachSteff)**, link to the license, indicate any
+you **credit Steff Vanhaverbeke (CoachSteff)**, link to the license, indicate any
 changes, and license your derivatives under the same terms. See [LICENSE](./LICENSE).
