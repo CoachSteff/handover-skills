@@ -1,6 +1,19 @@
 # Handover & Resume — Session Continuity Skills
 
-A pair of skills for Claude Code and Craft Agents that keep long coding sessions from degrading.
+A pair of skills by Steff Vanhaverbeke ([CoachSteff.live](https://coachsteff.live)) for Claude Code and Craft Agents that keep long coding sessions from degrading.
+
+<p>
+  <a href="https://github.com/CoachSteff/handover-skills/releases"><img alt="Release" src="https://img.shields.io/github/v/release/CoachSteff/handover-skills?color=00BFFF&label=release"></a>
+  <a href="LICENSE"><img alt="Licence: CC BY-SA 4.0" src="https://img.shields.io/badge/licence-CC%20BY--SA%204.0-659E2E"></a>
+  <a href="TRADEMARKS.md"><img alt="Brand: all rights reserved" src="https://img.shields.io/badge/brand-all%20rights%20reserved-393939"></a>
+  <a href="CONTRIBUTING.md"><img alt="Purpose: educational example" src="https://img.shields.io/badge/purpose-educational%20example-393939"></a>
+  <a href="CONTRIBUTING.md"><img alt="Contributions: not accepted" src="https://img.shields.io/badge/contributions-not%20accepted-393939"></a>
+  <a href="handover/SKILL.md"><img alt="Format: SKILL.md" src="https://img.shields.io/badge/format-SKILL.md-393939"></a>
+  <a href="CHANGELOG.md"><img alt="Keep a Changelog" src="https://img.shields.io/badge/changelog-keep%20a%20changelog-393939"></a>
+</p>
+
+> **An example for educational purposes.** These skills are published to learn from. Copy them, fork them and adapt them under the [CC BY-SA 4.0 licence](LICENSE), without the CoachSteff brand ([TRADEMARKS.md](TRADEMARKS.md)). It does not take contributions: issues and pull requests are closed without review ([CONTRIBUTING.md](CONTRIBUTING.md)).
+
 They treat a session boundary as **state transfer, not conversation summary** — you write the truth
 into durable files inside your project, then start a fresh session that reconstructs state from those
 files instead of from a giant, noisy transcript.
@@ -96,10 +109,15 @@ the only dependencies are `git` and a shell.
 list of work per project with hard "done when" criteria, and `/sprint` delegates that work to
 worker sessions and closes items only with evidence. A handover's next steps can cite backlog IDs.
 
-## License
+## Manual
+
+[MANUAL.md](MANUAL.md) is the practical guide (the Dutch version is [HANDLEIDING.md](HANDLEIDING.md)).
+
+## Licence
 
 © 2026 Steff Vanhaverbeke (CoachSteff). Licensed under
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) — a copyleft
 license. You may share and adapt this material, including commercially, as long as
 you **credit Steff Vanhaverbeke (CoachSteff)**, link to the license, indicate any
-changes, and license your derivatives under the same terms. See [LICENSE](./LICENSE).
+changes, and license your derivatives under the same terms. See [LICENSE](./LICENSE). The CoachSteff
+name and marks are not part of the licence, see [TRADEMARKS.md](TRADEMARKS.md).
