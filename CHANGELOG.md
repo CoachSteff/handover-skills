@@ -6,6 +6,12 @@ The first tag, `v1.0`, predates semantic versions and stays as it is. Each line 
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-15
+
+### Fixed
+
+- `LICENSE` holds the full official CC BY-SA 4.0 legal text, so GitHub recognises the licence. The copyright line names Steff Vanhaverbeke only (B-002).
+
 ## [1.1.0] - 2026-12-15
 
 ### Added
@@ -27,6 +33,7 @@ The first tag, `v1.0`, predates semantic versions and stays as it is. Each line 
 - `MANUAL.md` and its Dutch version `HANDLEIDING.md`.
 - The CC BY-SA 4.0 licence.
 
-[Unreleased]: https://github.com/CoachSteff/handover-skills/compare/v1.1.0...HEAD
+[Unreleased]: https://github.com/CoachSteff/handover-skills/compare/v1.1.1...HEAD
+[1.1.1]: https://github.com/CoachSteff/handover-skills/compare/v1.1.0...v1.1.1
 [1.1.0]: https://github.com/CoachSteff/handover-skills/compare/v1.0...v1.1.0
 [1.0]: https://github.com/CoachSteff/handover-skills/releases/tag/v1.0
